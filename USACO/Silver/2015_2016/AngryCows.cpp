@@ -1,6 +1,5 @@
 #include <bits/stdc++.h>
 using namespace std;
-const int MM = 50005;
 int n, k;
 vector<int> a;
 bool check(int m){
