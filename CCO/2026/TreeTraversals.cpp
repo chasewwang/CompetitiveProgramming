@@ -95,7 +95,7 @@ void solve(){
     for (int i = 1; i <= n; i++) maxd = max(maxd, dep[i]);
     vector<ll> ans(2 * n + 5, 1);
     vector<ll> lcad(maxd + 1);
-    
+
     for (int i = maxd; i > 0; i--){
         ans[n] = (ans[n] * fact[depv[i].size()]) % MOD;
         int r = up[depv[i][0]][0];
@@ -139,7 +139,7 @@ int main(){
     cin.tie(0);
     fact[0] = 1;
     for (int i = 1; i < MM; i++){
-        fact[i] = (fact[i - 1] * i)%MOD;
+        fact[i] = (fact[i - 1] * i) % MOD;
     }
     invfact[MM - 1] = bpow(fact[MM - 1], MOD - 2);
     for (int i = MM - 2; i >= 0; i--){
