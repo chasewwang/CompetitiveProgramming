@@ -3,6 +3,7 @@
 
 IOI '13 P5 - Robots
 */
+
 #include <bits/stdc++.h>
 using namespace std;
 const int MV = 50005;
