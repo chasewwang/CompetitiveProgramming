@@ -1,3 +1,5 @@
+// CCO '05 P1 - Number Matrix
+
 #include <bits/stdc++.h>
 using namespace std;
 int g[101][101], n, m;
