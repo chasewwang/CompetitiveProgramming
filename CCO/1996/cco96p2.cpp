@@ -1,3 +1,5 @@
+// CCO '96 P2 - SafeBreaker
+
 #include <bits/stdc++.h>
 using namespace std;
 void solve(){
