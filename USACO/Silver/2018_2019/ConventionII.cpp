@@ -1,3 +1,10 @@
+/*
+1/1/2027
+
+USACO 2018 December Contest, Silver
+Problem 2. Convention II
+*/
+
 #include <bits/stdc++.h>
 using namespace std;
 int main(){
